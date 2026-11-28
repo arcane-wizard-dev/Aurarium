@@ -12,6 +12,14 @@ AUR.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Added: View and copy the last 250 debug messages from the addon settings, even after a reload or logout",
+			"Requires Arcane Wizard: Library revision 9 or later"
+		}
+	},
+	{
+		version = "v2.51",
+		date = "2026-11-25",
+		entries = {
 			"Added: In-game help answers common questions and explains each chat command. Open it from the addon settings or type the addon's slash command followed by 'help'",
 			"Updated: deDE, enUS, ruRU localizations",
 			"Requires Arcane Wizard: Library revision 8 or later"
@@ -89,15 +97,6 @@ AUR.CHANGELOG = {
 		entries = {
 			"Changed: The debug mode option now combines an enable checkbox with a Basic or Advanced level selector",
 			"Updated: deDE, enUS, ruRU localizations",
-			"Minor code adjustments"
-		}
-	},
-	{
-		version = "v2.42",
-		date = "2026-11-01",
-		entries = {
-			"Changed: The TOC no longer restricts loading by game type",
-			"Requires Arcane Wizard: Library revision 3 or later",
 			"Minor code adjustments"
 		}
 	}
