@@ -12,6 +12,14 @@ AUR.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Changed: The addon no longer loads in Talebound",
+			"Removed: TOC version for patch 12.1.5 [retail]"
+		}
+	},
+	{
+		version = "v2.52",
+		date = "2026-11-28",
+		entries = {
 			"Added: View and copy the last 250 debug messages from the addon settings, even after a reload or logout",
 			"Requires Arcane Wizard: Library revision 9 or later"
 		}
@@ -89,15 +97,6 @@ AUR.CHANGELOG = {
 		entries = {
 			"Changed: Debug messages are now converted and formatted only when debug mode is enabled",
 			"Requires Arcane Wizard: Library revision 4 or later"
-		}
-	},
-	{
-		version = "v2.43",
-		date = "2026-11-03",
-		entries = {
-			"Changed: The debug mode option now combines an enable checkbox with a Basic or Advanced level selector",
-			"Updated: deDE, enUS, ruRU localizations",
-			"Minor code adjustments"
 		}
 	}
 	-- END GENERATED CHANGELOG
