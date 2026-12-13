@@ -12,6 +12,14 @@ AUR.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Added: More questions and answers in the in-game help window",
+			"Updated: deDE, enUS, ruRU localizations"
+		}
+	},
+	{
+		version = "v2.54",
+		date = "2026-12-07",
+		entries = {
 			"Changed: Chat commands now ignore capitalization"
 		}
 	},
@@ -88,14 +96,6 @@ AUR.CHANGELOG = {
 			"Fixed: Characters with an unknown class now appear in white in the character menu",
 			"Fixed: The Character and Account tabs now return to the current month after a character is deleted",
 			"Minor code adjustments"
-		}
-	},
-	{
-		version = "v2.45",
-		date = "2026-11-06",
-		entries = {
-			"Changed: The Basic debug level now shows important messages, while Advanced also includes technical details",
-			"Updated: deDE, enUS, ruRU localizations"
 		}
 	}
 	-- END GENERATED CHANGELOG
