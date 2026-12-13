@@ -288,8 +288,22 @@ function Utils.OpenHelp()
 		{name = "overview", description = L["help.overview"]},
 		{name = "chart", description = L["help.chart"]}
 	}, {
-		{question = L["help.faq.character.question"], answer = L["help.faq.character.answer"]},
-		{question = L["help.faq.warband.question"], answer = L["help.faq.warband.answer"], available = AWL.GAME_TYPE_RETAIL}
+		{id = "AUR-001", question = L["help.faq.character.question"], answer = L["help.faq.character.answer"]},
+		{
+			id = "AUR-002",
+			question = L["help.faq.warband.question"],
+			answer = L["help.faq.warband.answer"],
+			available = AWL.GAME_TYPE_RETAIL
+		},
+		{id = "AUR-003", question = L["help.faq.daily-change.question"], answer = L["help.faq.daily-change.answer"]},
+		{id = "AUR-004", question = L["help.faq.chart-history.question"], answer = L["help.faq.chart-history.answer"]},
+		{
+			id = "AUR-005",
+			question = L["help.faq.token-history.question"],
+			answer = L["help.faq.token-history.answer"],
+			available = AWL.GAME_TYPE_RETAIL
+		},
+		{id = "AUR-006", question = L["help.faq.delete-character.question"], answer = L["help.faq.delete-character.answer"]}
 	})
 end
 

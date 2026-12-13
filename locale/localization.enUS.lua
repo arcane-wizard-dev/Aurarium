@@ -22,6 +22,14 @@ L["help.faq.character.question"] = "Why is a character missing from the overview
 L["help.faq.character.answer"] = "A character appears after logging in for the first time with Aurarium enabled. While the character is offline, the overview shows the last recorded balance."
 L["help.faq.warband.question"] = "What is the difference between \"Total\" and \"Warband\"?"
 L["help.faq.warband.answer"] = "\"Total\" adds up the balances of all recorded characters for the selected currency. \"Warband\" shows the shared balance for each Warband currency."
+L["help.faq.daily-change.question"] = "Why does the Gold Display show a dash for today's change?"
+L["help.faq.daily-change.answer"] = "Aurarium compares the current gold balance with the last balance recorded before today. A dash means there is no earlier balance to compare it with."
+L["help.faq.chart-history.question"] = "Why does the chart show the same balance for several days?"
+L["help.faq.chart-history.answer"] = "On days without a new entry, Aurarium carries forward the last recorded balance. The chart starts with the first recorded value."
+L["help.faq.token-history.question"] = "Why are older WoW Token prices missing?"
+L["help.faq.token-history.answer"] = "Aurarium records the WoW Token price in gold for the current region while a character is logged in. The price history starts when Aurarium first receives a price."
+L["help.faq.delete-character.question"] = "What happens when a character is removed from the overview?"
+L["help.faq.delete-character.answer"] = "Aurarium deletes the saved data for that character, including the gold and currency history. The character and all in-game balances remain unchanged."
 
 -- Options
 

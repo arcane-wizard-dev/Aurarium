@@ -14,6 +14,14 @@ L["help.faq.character.question"] = "Warum fehlt ein Charakter in der Übersicht?
 L["help.faq.character.answer"] = "Ein Charakter erscheint nach dem ersten Einloggen mit aktiviertem Aurarium. Während der Charakter ausgeloggt ist, zeigt die Übersicht seinen zuletzt erfassten Stand."
 L["help.faq.warband.question"] = "Was ist der Unterschied zwischen „Gesamt“ und „Kriegsmeute“?"
 L["help.faq.warband.answer"] = "„Gesamt“ addiert die Bestände der erfassten Charaktere für die gewählte Währung. „Kriegsmeute“ zeigt den gemeinsamen Bestand jeder Kriegsmeutenwährung."
+L["help.faq.daily-change.question"] = "Warum zeigt die Goldanzeige bei der heutigen Veränderung einen Strich an?"
+L["help.faq.daily-change.answer"] = "Die Goldanzeige vergleicht den aktuellen Goldstand mit dem letzten erfassten Stand vor dem heutigen Tag. Fehlt dieser Vergleichswert, erscheint ein Strich."
+L["help.faq.chart-history.question"] = "Warum bleibt der Bestand im Diagramm an manchen Tagen unverändert?"
+L["help.faq.chart-history.answer"] = "Für Tage ohne neue Aufzeichnung übernimmt Aurarium den letzten bekannten Bestand. Der Verlauf beginnt mit dem ersten erfassten Wert."
+L["help.faq.token-history.question"] = "Warum fehlen ältere Preise der WoW-Marke?"
+L["help.faq.token-history.answer"] = "Aurarium zeichnet den Goldpreis der WoW-Marke für die aktuelle Spielregion auf, während ein Charakter eingeloggt ist. Der Preisverlauf beginnt mit der ersten erfolgreichen Abfrage."
+L["help.faq.delete-character.question"] = "Was passiert beim Löschen eines Charakters aus der Übersicht?"
+L["help.faq.delete-character.answer"] = "Aurarium entfernt die gespeicherten Daten dieses Charakters einschließlich seines Gold- und Währungsverlaufs. Der Charakter und seine Bestände im Spiel bleiben erhalten."
 
 -- Options
 
