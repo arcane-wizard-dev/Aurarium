@@ -12,6 +12,13 @@ AUR.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Added: TOC version for patch 12.2.0 [retail]"
+		}
+	},
+	{
+		version = "v2.55",
+		date = "2026-12-13",
+		entries = {
 			"Added: More questions and answers in the in-game help window",
 			"Updated: deDE, enUS, ruRU localizations"
 		}
@@ -87,15 +94,6 @@ AUR.CHANGELOG = {
 			"Changed: Reworked the options menu to prevent errors in Blizzard's settings and added a button to restore default values",
 			"Removed: Addon options from Blizzard's settings search",
 			"Requires Arcane Wizard: Library revision 5 or later"
-		}
-	},
-	{
-		version = "v2.46",
-		date = "2026-11-08",
-		entries = {
-			"Fixed: Characters with an unknown class now appear in white in the character menu",
-			"Fixed: The Character and Account tabs now return to the current month after a character is deleted",
-			"Minor code adjustments"
 		}
 	}
 	-- END GENERATED CHANGELOG
