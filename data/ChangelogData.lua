@@ -12,6 +12,13 @@ AUR.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Added: TOC version for patch 1.60.2 [forever]"
+		}
+	},
+	{
+		version = "v2.56",
+		date = "2026-12-17",
+		entries = {
 			"Added: TOC version for patch 12.2.0 [retail]"
 		}
 	},
@@ -85,15 +92,6 @@ AUR.CHANGELOG = {
 			"Changed: Reduced repeated calculations when tracking gold and currencies and updating the gold display",
 			"Changed: Reduced repeated sorting, calculations, and layout queries in character lists, currency overviews, charts, and WoW Token price history, and reused table rows when refreshing the overview",
 			"Minor code adjustments"
-		}
-	},
-	{
-		version = "v2.47",
-		date = "2026-11-10",
-		entries = {
-			"Changed: Reworked the options menu to prevent errors in Blizzard's settings and added a button to restore default values",
-			"Removed: Addon options from Blizzard's settings search",
-			"Requires Arcane Wizard: Library revision 5 or later"
 		}
 	}
 	-- END GENERATED CHANGELOG
