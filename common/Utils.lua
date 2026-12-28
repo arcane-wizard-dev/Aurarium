@@ -286,7 +286,10 @@ end
 function Utils.OpenHelp()
 	AWL.Frames:OpenSlashHelp(addonName, {SLASH_Aurarium1, SLASH_Aurarium2}, {
 		{name = "overview", description = L["help.overview"]},
-		{name = "chart", description = L["help.chart"]}
+		{name = "chart", description = L["help.chart"]},
+		{name = "log"},
+		{name = "version"},
+		{name = "profile"}
 	}, {
 		{id = "AUR-001", question = L["help.faq.character.question"], answer = L["help.faq.character.answer"]},
 		{

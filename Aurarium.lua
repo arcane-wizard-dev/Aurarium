@@ -175,6 +175,12 @@ local function SlashCommand(msg)
 		Overview:Show()
 	elseif command == "chart" then
 		Chart:Show()
+	elseif command == "log" then
+		AWL.Frames:OpenDebugHistory(addonName)
+	elseif command == "version" then
+		Addon:PrintVersion()
+	elseif command == "profile" then
+		Addon:PrintActiveProfile()
 	elseif command == "help" then
 		Utils.OpenHelp()
 	else

@@ -57,6 +57,9 @@ To manage the addon, type the following commands in chat and press Enter:
 * Type `/aur` or `/aurarium` to access the addon options menu.
 * Type `/aur help` or `/aurarium help` to see the available chat commands and answers to frequently asked questions.
 * Type `/aur changelog` or `/aurarium changelog` to open the changelog.
+* Type `/aur log` or `/aurarium log` to open the debug history.
+* Type `/aur version` or `/aurarium version` to see the addon, library, and game versions in chat.
+* Type `/aur profile` or `/aurarium profile` to see whether the current character uses the account profile or a character profile.
 * Type `/aur overview` or `/aurarium overview` to manually display the Gold and Currency Overview.
 * Type `/aur chart` or `/aurarium chart` to manually display the Chart.
 
