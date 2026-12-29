@@ -12,6 +12,14 @@ AUR.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Added: Chat commands to open the debug history (log), show version information (version), and check the active profile (profile)",
+			"Requires Arcane Wizard: Library revision 11 or later"
+		}
+	},
+	{
+		version = "v2.57",
+		date = "2026-12-23",
+		entries = {
 			"Added: TOC version for patch 1.60.2 [forever]"
 		}
 	},
@@ -83,15 +91,6 @@ AUR.CHANGELOG = {
 			"Changed: Character names now include first and last names [forever]",
 			"Changed: The chart's Category dropdown is disabled when Gold & Currencies is the only option [forever]",
 			"Requires Arcane Wizard: Library revision 6 or later"
-		}
-	},
-	{
-		version = "v2.48",
-		date = "2026-11-14",
-		entries = {
-			"Changed: Reduced repeated calculations when tracking gold and currencies and updating the gold display",
-			"Changed: Reduced repeated sorting, calculations, and layout queries in character lists, currency overviews, charts, and WoW Token price history, and reused table rows when refreshing the overview",
-			"Minor code adjustments"
 		}
 	}
 	-- END GENERATED CHANGELOG
